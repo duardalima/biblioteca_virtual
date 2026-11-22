@@ -98,7 +98,7 @@ section .main .main_tag .main_btn{
 }
 
 section .main .main_img img{
-    width: 780px;
+    width: 900px;
     position: relative;
     top: 90px;
     left: 20px;
@@ -182,3 +182,28 @@ section .main .main_img img{
 
 
 
+/*Books*/
+
+.featured_boks{
+    width: 100%;
+    height: 100vh;
+    padding: 70px 0;
+}
+
+.featured_boks h1{
+    display: flex;
+    justify-content: center;
+    font-size: 45px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+
+.featured_boks .featured_books_box{
+    width: 95%;
+    height: 60vh;
+    margin: 0 auto;
+    display:grid;
+    grid-template-columns: repeat(15, 1fr);
+    overflow: hidden;
+    overflow-x: scroll;
+}
