@@ -208,7 +208,7 @@ section .main .main_img img{
     overflow-x: scroll;
 }
 
-.featured_boks .featured_books_box .featured_books_card{
+.featured_boks .featured_books_box .featured_book_card{
     width: 250px;
     height: 420px;
     text-align: center;
@@ -216,3 +216,12 @@ section .main .main_img img{
     border: 1px solid #919191;
     margin: 20px auto;
 }
+
+.featured_boks .featured_books_box .featured_book_card:hover{
+    box-shadow: 0 0 5px #089da1;
+}
+
+.featured_boks .featured_books_box .featured_book_card .featurde_book_img img{
+    width: 150px;
+}
+
