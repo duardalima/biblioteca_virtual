@@ -411,7 +411,7 @@ section .main .main_img img{
 .banner{
     width: 100%;
     height: 50vh;
-    background-image: url(img/DIGITAL_BOOK.png);
+    background-image: url(img/teste.png);
     background-size: cover;
     background-position: center;
 }
