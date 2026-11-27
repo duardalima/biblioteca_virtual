@@ -289,11 +289,12 @@ section .main .main_img img{
 
 .arrivals .arrivals_box{
     width: 95%;
+    max-width: 1400px;
     margin: 0 auto;
     display: grid;
-    flex-wrap: wrap;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
     grid-gap: 25px 0;
+    align-items: start;
 }
 
 .arrivals .arrivals_box .arrivals_card{
@@ -355,7 +356,144 @@ section .main .main_img img{
     color: #000;
 }
 
+/* Estilos para a seção de trabalho com Swiper */
+.trabalho .card-wrapper {
+    position: relative;
+    padding: 20px 0 60px;
+    overflow: hidden;
+}
 
+.trabalho .card-list {
+    list-style: none;
+    padding: 0;
+}
+
+.trabalho .card-item {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.trabalho .card-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.trabalho .card-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.trabalho .card-item:hover .card-image {
+    transform: scale(1.05);
+}
+
+.trabalho .badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: white;
+    z-index: 1;
+}
+
+.trabalho .badge.Doacoes {
+    background-color: #f07a0c;
+}
+
+.trabalho .badge.Literatura {
+    background-color: #2c3e50;
+}
+
+.trabalho .badge.Musica {
+    background-color: #9b59b6;
+}
+
+.trabalho .badge.Meio-ambiente {
+    background-color: #27ae60;
+}
+
+.trabalho .badge.Futebol {
+    background-color: #e74c3c;
+}
+
+.trabalho .card-title {
+    padding: 25px 25px 15px;
+    font-size: 1.2rem;
+    color: #2c3e50;
+    line-height: 1.5;
+    margin: 0;
+    flex-grow: 1;
+}
+
+.trabalho .btn-saiba-mais {
+    margin: 0 25px 25px;
+    padding: 12px 25px;
+    background-color: #f07a0c;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    align-self: flex-start;
+}
+
+.trabalho .btn-saiba-mais:hover {
+    background-color: #d35400;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(240, 122, 12, 0.3);
+}
+
+/* Navegação do Swiper */
+.trabalho .swiper-button-prev,
+.trabalho .swiper-button-next {
+    color: #f07a0c;
+    background-color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s;
+}
+
+.trabalho .swiper-button-prev:hover,
+.trabalho .swiper-button-next:hover {
+    background-color: #f07a0c;
+    color: white;
+    transform: scale(1.1);
+}
+
+.trabalho .swiper-button-prev:after,
+.trabalho .swiper-button-next:after {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.trabalho .swiper-pagination-bullet {
+    width: 12px;
+    height: 12px;
+    background-color: #ddd;
+    opacity: 1;
+}
+
+.trabalho .swiper-pagination-bullet-active {
+    background-color: #f07a0c;
+}
 /*reviews*/
 
 .reviews{
