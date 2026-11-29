@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Biblioteca Virtual</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/flickity@2/dist/flickity.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
 </head>
 <body>
@@ -21,7 +22,7 @@
                 <li><a href="#Home">Home</a></li>
                 <li><a href="#About">Sobre Nós</a></li>
                 <li><a href="#Featured">Mais procurados</a></li>
-                <li><a href="#Arrivals">Novidades</a></li>
+                <li><a href="#Arrivals">Livros em Destaque!</a></li>
                 <li><a href="#Reviews">Resenhas Literárias</a></li>
                 <li><a href="#Blog">Blog</a></li>
             </ul>
@@ -39,9 +40,9 @@
                  <h1>Sejam bem-vindos à <br><span>Biblioteca Virtual</span></h1>
 
                  <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
-                    lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+                    Somos mais do que uma biblioteca; somos um ponto de encontro para mentes curiosas, um espaço digital dedicado a conectar pessoas e histórias.
+                    Com um acervo em constante crescimento e uma equipe apaixonada por literatura, nosso objetivo é simples: facilitar o seu acesso ao conhecimento e à imaginação. 
+                    Do clássico ao contemporâneo, do físico ao digital, estamos aqui para guiar sua próxima jornada literária
                  </p>
                  <a href="#" class="main_btn">Read More</a>
             </div>
@@ -103,7 +104,7 @@
         </div>
         
         <div class="about_tag">
-            <h1>About Us</h1>
+            <h1>Sobre Nós</h1>
             <p>
                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
@@ -119,9 +120,10 @@
     <!--Books-->
 
     <div class="featured_boks">
-        <h1>Featured Books</h1>
+        <h1>Livros em Destaque</h1>
 
-        <div class="featured_book_box" id="carousel">
+        <div class="featured_book_box js-flickity"
+         data-flickity-options='{ "wrapAround": true, "cellAlign": "left", "contain": true, "pageDots": false }'>
 
             <div class="featured_book_card">
 
@@ -281,7 +283,7 @@
     <!--Arrivals-->
 
     <div class="arrivals">
-        <h1>New Arrivals</h1>
+        <h1>Novidades!</h1>
 
         <div class="arrivals_box">
 
@@ -564,7 +566,7 @@
     <!---Blog-->
 
     <div class="blog">
-        <h1>Our Blog</h1>
+        <h1>Conheça nosso Blog</h1>
         <div class="blog_box">
 
             <div class="blog_card">
@@ -572,7 +574,7 @@
                     <img src="img/blog_1.jpg">
                   </div>
                   <div class="blog_tag">
-                    <h2>Blogger</h2>
+                    <h2>O que a literatura pode te ensinar? 7 lições que os grandes livros revelam</h2>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                         <div class="blog_icon">
                             <i class="fa-solid fa-calendar-days"></i>
@@ -588,7 +590,7 @@
                     <img src="img/blog_2.jpg">
                   </div>
                   <div class="blog_tag">
-                    <h2>Blogger</h2>
+                    <h2>Gênero gótico: origem, características e grandes obras</h2>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                         <div class="blog_icon">
                             <i class="fa-solid fa-calendar-days"></i>
@@ -603,7 +605,7 @@
                     <img src="img/blog_3.jpg">
                   </div>
                   <div class="blog_tag">
-                    <h2>Blogger</h2>
+                    <h2>Gênero lírico: o que é, características e principais formas</h2>
                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
                         <div class="blog_icon">
                             <i class="fa-solid fa-calendar-days"></i>
@@ -628,15 +630,6 @@
                 </p>
             </div>
 
-            <div class="tag">
-                <h1>Quick Links</h1>
-                    <a href="#">Home</a>
-                    <a href="#">About</a>
-                    <a href="#">Featured</a>
-                    <a href="#">Arrivals</a>
-                    <a href="#">Reviews</a>
-                    <a href="#">Blog</a>
-            </div>
 
             <div class="tag">
                 <h1>Contact Info</h1>
@@ -669,6 +662,6 @@
 
     </footer>
 
-
+    <script src="https://unpkg.com/flickity@2/dist/flickity.pkgd.min.js"></script>
 </body>
 </html>
