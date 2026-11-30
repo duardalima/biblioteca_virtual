@@ -186,7 +186,7 @@ section .main .main_img img{
 
 .featured_boks{
     width: 100%;
-    padding: 70px 0;   /* removi o height: 100vh */
+    padding: 70px 0; 
     background:#fff;
 }
 
@@ -209,11 +209,13 @@ section .main .main_img img{
 .featured_boks .featured_book_box .featured_book_card{
     width: 250px;
     height: 420px;
+    box-shadow: 0 0 20px #aaa;
     text-align: center;
     padding: 5px;
-    border: 1px solid #919191;
-    margin: 0 20px;   /* antes era: auto 20px */
+    margin: 20px 20px; 
     background: #fff;
+    vertical-align: top;
+    transition: height 1s;
 }
 
 .featured_boks .featured_book_box .featured_book_card:hover{
