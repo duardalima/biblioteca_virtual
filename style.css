@@ -202,7 +202,7 @@ section .main .main_img img{
 }
 
 .featured_boks .featured_book_box{
-    width: 95%;
+    width: 75%;
     margin: 0 auto;
 }
 
@@ -435,10 +435,6 @@ section .main .main_img img{
 }
 
 
-
-
-
-
 /*Blog*/
 
 .blog{
@@ -491,7 +487,7 @@ section .main .main_img img{
 
 .blog .blog_box .blog_card .blog_tag p{
     margin-top: 10px;
-    text-align: justify;
+    text-align: left;
     line-height: 22px;
 }
 
@@ -503,6 +499,25 @@ section .main .main_img img{
     cursor: pointer;
 }
 
+.blogs_tag{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: #089da1;
+    padding: 10px 0;
+}
+
+.blog_tag{
+    border: none;
+    background: none;
+}
+
+.blog_tags:hover{
+    border: 1px solid #089da1;
+    background: #089da1;
+    color: #fff;
+    border-radius: 20px;
+}
 
 /*Footer*/
 
