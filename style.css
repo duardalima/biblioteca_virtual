@@ -451,16 +451,23 @@ section .main .main_img img{
 
 .blog .blog_box{
     width: 95%;
+    max-width: 1500px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
 }
 
 .blog .blog_box .blog_card{
     margin: 0 auto;
     width: 450px;
+    display: flex;
+    flex-direction: column;
     height: auto;
+    border-radius: 8px;
+    overflow: hidden;
     box-shadow: 0 0 8px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 
@@ -477,6 +484,10 @@ section .main .main_img img{
     object-position: center;
 }
 
+.blog .blog_box .blog_card:hover .blog_img img{
+    transform: scale(1.05);
+}
+
 .blog .blog_box .blog_card .blog_tag{
     padding: 20px;
 }
@@ -488,6 +499,7 @@ section .main .main_img img{
 .blog .blog_box .blog_card .blog_tag p{
     margin-top: 10px;
     text-align: left;
+    color: #444;
     line-height: 22px;
 }
 
@@ -503,6 +515,8 @@ section .main .main_img img{
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
+    border-radius: 20px;
+    font-size: 14px;
     color: #089da1;
     padding: 10px 0;
 }
