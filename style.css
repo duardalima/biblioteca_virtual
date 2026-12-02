@@ -18,7 +18,7 @@ section nav{
     display: flex;
     align-items: center;
     justify-content: space-around;
-    box-shadow: 0 0 10px #089da1;
+    box-shadow: 0 0 10px #1229B0;
     background: #fff;
     position: fixed;
     left: 0;
@@ -46,7 +46,7 @@ section nav li a{
 }
 
 section nav li a:hover{
-    color: #089da1;
+    color: #1229B0;
 }
 
 section nav .social_icon i{
@@ -55,7 +55,7 @@ section nav .social_icon i{
 }
 
 section nav .social_icon i:hover{
-    color: #089da1;
+    color: #1229B0;
     cursor: pointer;
 }
 
@@ -75,7 +75,7 @@ section .main h1{
 }
 
 section .main h1 span{
-    color: #089da1;
+    color: #1229B0;
 }
 
 section .main p{
@@ -92,7 +92,7 @@ section .main .main_tag .main_btn{
     top: 200px;
     left: 25px;
     padding: 10px 20px;
-    background: #089da1;
+    background: #1229B0;
     color: #fff;
     text-decoration: none;
 }
@@ -124,13 +124,13 @@ section .main .main_img img{
     text-align: center;
     width: 310px;
     height: auto;
-    box-shadow: 0 0 8px #089da1;
+    box-shadow: 0 0 8px #1229B0;
     padding: 15px 10px;
 }
 
 
 .services .services_box .services_card i{
-    color:#089da1;
+    color:#1229B0;
     font-size: 40px;
     margin-bottom: 15px;
     cursor: pointer;
@@ -173,7 +173,7 @@ section .main .main_img img{
 
 .about .about_tag .about_btn{
     padding: 10px 20px;
-    background: #089da1;
+    background: #1229B0;
     color: #fff;
     text-decoration: none;
     position: relative;
@@ -219,7 +219,7 @@ section .main .main_img img{
 }
 
 .featured_boks .featured_book_box .featured_book_card:hover{
-    box-shadow: 0 0 5px #089da1;
+    box-shadow: 0 0 5px #1229B0;
 }
 
 .featured_boks .featured_book_box .featured_book_card .featurde_book_img img{
@@ -235,7 +235,7 @@ section .main .main_img img{
 }
 
 .featured_boks .featured_book_box .featured_book_card .featurde_book_tag .categories{
-    color: #089da1;
+    color: #1229B0;
     margin-top: 8px;
 }
 
@@ -252,13 +252,13 @@ section .main .main_img img{
 
 .featured_boks .featured_book_box .featured_book_card .featurde_book_tag .f_btn{
     padding: 8px 20px;
-    border: 2px solid #089da1;
+    border: 2px solid #1229B0;
     text-decoration: none;
     color: #000;
 }
 
 .flickity-prev-next-button {
-    background: #089da1;
+    background: #1229B0;
 }
 
 .flickity-prev-next-button .flickity-button-icon {
@@ -266,7 +266,7 @@ section .main .main_img img{
 }
 
 .flickity-prev-next-button:hover {
-    background: #089da1;
+    background: #1229B0;
 }
 
 
@@ -307,7 +307,7 @@ section .main .main_img img{
 }
 
 .arrivals .arrivals_box .arrivals_card:hover{
-    box-shadow: 0 0 5px #089da1;
+    box-shadow: 0 0 5px #1229B0;
 }
 
 .arrivals .arrivals_box .arrivals_card .arrivals_image{
@@ -343,13 +343,13 @@ section .main .main_img img{
 }
 
 .arrivals .arrivals_box .arrivals_card .arrivals_tag .arrivals_icon{
-    color: #089da1;
+    color: #1229B0;
     margin-bottom: 18px;
 }
 
 .arrivals .arrivals_box .arrivals_card .arrivals_tag .arrivals_btn{
     padding: 8px 20px;
-    border: 2px solid #089da1;
+    border: 2px solid #1229B0;
     text-decoration: none;
     color: #000;
 }
@@ -380,7 +380,7 @@ section .main .main_img img{
 .reviews .review_box .review_card{
     width: 400px;
     height: 320px;
-    box-shadow: 0 0 8px #089da1;
+    box-shadow: 0 0 8px #1229B0;
     padding: 15px;
     margin: 0 12px;
 }
@@ -409,7 +409,7 @@ section .main .main_img img{
     font-size: 16px;
     float: left;
     margin-top: 20px;
-    color: #089da1;
+    color: #1229B0;
     padding: 0 1px;
 }
 
@@ -426,7 +426,7 @@ section .main .main_img img{
 
 .banner .banner_btn{
     padding: 8px 20px;
-    background: #089da1;
+    background: #1229B0;
     text-decoration: none;
     color: #fff;
     position: relative;
@@ -493,7 +493,7 @@ section .main .main_img img{
 }
 
 .blog .blog_box .blog_card .blog_tag h2{
-    color: #089da1;
+    color: #1229B0;
 }
 
 .blog .blog_box .blog_card .blog_tag p{
@@ -507,7 +507,7 @@ section .main .main_img img{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    color: #089da1;
+    color: #1229B0;
     cursor: pointer;
 }
 
@@ -517,7 +517,7 @@ section .main .main_img img{
     gap: 8px;
     border-radius: 20px;
     font-size: 14px;
-    color: #089da1;
+    color: #1229B0;
     padding: 10px 0;
 }
 
@@ -527,8 +527,8 @@ section .main .main_img img{
 }
 
 .blog_tags:hover{
-    border: 1px solid #089da1;
-    background: #089da1;
+    border: 1px solid #1229B0;
+    background: #1229B0;
     color: #fff;
     border-radius: 20px;
 }
@@ -606,7 +606,7 @@ footer .footer_main .tag .search_bar input{
 
 footer .footer_main .tag .search_bar button{
     padding: 7px 15px;
-    background: #089da1;
+    background: #1229B0;
     border: none;
     margin-top: 15px;
     border-radius: 25px;
@@ -623,6 +623,6 @@ footer .end{
 }
 
 footer .end span{
-    color: #089da1;
+    color: #1229B0;
     margin-left: 10px;
 }
