@@ -162,11 +162,12 @@ section .main .main_img img{
 }
 
 .services .services_box{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
     width: 95%;
+    max-width: 1200px;
     margin: 0 auto;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
 }
 
 .services .services_box .services_card{
@@ -174,9 +175,13 @@ section .main .main_img img{
     width: 310px;
     height: auto;
     box-shadow: 0 0 8px #1229B0;
-    padding: 15px 10px;
+    padding: 20px 10px;
 }
 
+.services .services_box .services_card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(18, 41, 176, 0.2);
+}
 
 .services .services_box .services_card i{
     color:#1229B0;
@@ -542,7 +547,7 @@ section .main .main_img img{
     height: 50px;
     line-height: 44px;
     text-align: center;
-    text-transform: uppercase;   /* novo */
+    text-transform: uppercase;  
     letter-spacing: 1px;
     text-decoration: none;
     background: #1229B0;
@@ -668,6 +673,8 @@ section .main .main_img img{
     gap: 8px;
     border-radius: 20px;
     font-size: 14px;
+    font-weight: bold;
+    border-radius: 20px;
     color: #1229B0;
     padding: 10px 0;
 }
