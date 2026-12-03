@@ -87,14 +87,63 @@ section .main p{
     left: 25px;
 }
 
-section .main .main_tag .main_btn{
+section .main .main_tag .main_link_wrapper{
     position: relative;
-    top: 200px;
-    left: 25px;
-    padding: 10px 20px;
+    margin-top: 150px;  
+    margin-left: 25px;
+    display: inline-block;
+    isolation: isolate;
+}
+
+section .main .main_tag .main_btn {
+    display: block;
+    width: 260px;
+    height: 50px;
+    line-height: 44px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
     background: #1229B0;
     color: #fff;
-    text-decoration: none;
+    border: 3px solid #1229B0;
+    transition: all .35s;
+    white-space: nowrap;
+}
+
+section .main .main_tag .main_icon {
+    width: 50px;
+    height: 50px;
+    border: 3px solid transparent;
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: rotate(45deg);
+    z-index: -1;
+    transition: all .35s;
+}
+
+section .main .main_tag .main_icon svg {
+    width: 30px;
+    position: absolute;
+    top: calc(50% - 15px);
+    left: calc(50% - 15px);
+    transform: rotate(-45deg);   /* desfaz a rotação para a seta ficar reta */
+    fill: #1229B0;
+    transition: all .35s;
+}
+
+/* Hover */
+section .main .main_tag .main_btn:hover {
+    width: 210px;
+    background: transparent;
+    color: #1229B0;
+}
+
+section .main .main_tag .main_btn:hover + .main_icon {
+    border: 3px solid #1229B0;
+    right: -25%;
 }
 
 section .main .main_img img{
@@ -255,6 +304,34 @@ section .main .main_img img{
     border: 2px solid #1229B0;
     text-decoration: none;
     color: #000;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: all .35s;
+}
+
+.featured_boks .featured_book_box .featured_book_card .featurde_book_tag .f_btn span {
+    position: relative;
+    z-index: 2;                     /* deixa o texto acima do fundo animado */
+}
+
+.featured_boks .featured_book_box .featured_book_card .featurde_book_tag .f_btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: #1229B0;            /* cor que preenche o botão */
+    transition: all .35s;
+}
+
+.featured_boks .featured_book_box .featured_book_card .featurde_book_tag .f_btn:hover {
+    color: #fff;
+}
+
+.featured_boks .featured_book_box .featured_book_card .featurde_book_tag .f_btn:hover::after {
+    width: 100%;
 }
 
 .flickity-prev-next-button {
@@ -352,8 +429,35 @@ section .main .main_img img{
     border: 2px solid #1229B0;
     text-decoration: none;
     color: #000;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: all .35s;
 }
 
+.arrivals .arrivals_box .arrivals_card .arrivals_tag .arrivals_btn span {
+    position: relative;
+    z-index: 2;
+}
+
+.arrivals .arrivals_box .arrivals_card .arrivals_tag .arrivals_btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: #1229B0;
+    transition: all .35s;
+}
+
+.arrivals .arrivals_box .arrivals_card .arrivals_tag .arrivals_btn:hover {
+    color: #fff;
+}
+
+.arrivals .arrivals_box .arrivals_card .arrivals_tag .arrivals_btn:hover::after {
+    width: 100%;
+}
 
 /*reviews*/
 
@@ -416,22 +520,69 @@ section .main .main_img img{
 
 /*Banner*/
 
-.banner{
+.banner {
     width: 100%;
     height: 50vh;
     background-image: url(img/teste.png);
     background-size: cover;
     background-position: center;
+    position: relative;  
 }
 
-.banner .banner_btn{
-    padding: 8px 20px;
-    background: #1229B0;
-    text-decoration: none;
-    color: #fff;
-    position: relative;
+.banner .banner_link_wrapper {
+    position: absolute;
     top: 70%;
     left: 7%;
+    isolation: isolate;
+}
+
+.banner .banner_btn {
+    display: block;
+    width: 200px;
+    height: 50px;
+    line-height: 44px;
+    text-align: center;
+    text-transform: uppercase;   /* novo */
+    letter-spacing: 1px;
+    text-decoration: none;
+    background: #1229B0;
+    color: #fff;
+    border: 3px solid #1229B0;
+    transition: all .35s;
+    white-space: nowrap;
+}
+
+.banner .banner_icon {
+    width: 50px;
+    height: 50px;
+    border: 3px solid transparent;
+    position: absolute;
+    top: 0;
+    right: 0;
+    transform: rotate(45deg);
+    z-index: -1;
+    transition: all .35s;
+}
+
+.banner .banner_icon svg {
+    width: 30px;
+    position: absolute;
+    top: calc(50% - 15px);
+    left: calc(50% - 15px);
+    transform: rotate(-45deg);
+    fill: #1229B0;
+    transition: all .35s;
+}
+
+.banner .banner_btn:hover {
+    width: 150px;
+    background: transparent;
+    color: #1229B0;
+}
+
+.banner .banner_btn:hover + .banner_icon {
+    border: 3px solid #1229B0;
+    right: -25%;
 }
 
 
